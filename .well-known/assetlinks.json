@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.valet.app",
+      "android:path": "/oauth/callback/kite",
+      "sha256_cert_fingerprints": [
+        "2C:D1:37:4E:6A:E4:2F:B9:BD:DC:1F:1C:C9:82:7C:7C:1B:AA:C6:EB:F7:97:48:5E:EF:E7:BA:2A:64:98:68:A7",
+        "63:A6:53:2C:0C:46:3D:FC:72:3F:38:C3:08:AC:69:5D:25:C9:F8:BC:B2:20:F9:72:A9:C3:7F:8D:6C:DA:C8:D6"
+      ]
+    }
+  }
+]
