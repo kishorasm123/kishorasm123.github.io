@@ -23,3 +23,5 @@ Never commit `key.properties`, keystore passwords, or private signing material. 
 ## Local validation
 
 Run `python validate.py` from this directory. The validator checks JSON structure, package/path/fingerprint, fixed callback content, and the Android manifest route. It performs no network or signing operation.
+
+<!-- rebuild trigger 2026-12-11T16:19:24 -->
